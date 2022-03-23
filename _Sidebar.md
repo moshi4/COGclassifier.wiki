@@ -1,0 +1,3 @@
+- Customize charts
+  - [Barchart](https://github.com/moshi4/FastDTLmapper/wiki/Customize-Barchart)
+  - [Piechart](https://github.com/moshi4/FastDTLmapper/wiki/Customize-Piechart)
