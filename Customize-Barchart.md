@@ -1,5 +1,3 @@
-## Customize Barchart
-
 This page describes script for customizing COGclassifier barchart figure.
 
 ## Usage
