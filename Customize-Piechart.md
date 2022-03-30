@@ -29,7 +29,7 @@ Example input file = [classifier_count.tsv](https://raw.githubusercontent.com/mo
 **Adjust figure width, height:**
 
     plot_cog_classifier_piechart -i classifier_count.tsv -o 02_piechart_adjust_figsize.html \
-                                 --width 250 --width 250
+                                 --width 250 --height 250
 
 ![02_piechart_adjust_figsize.png](https://raw.githubusercontent.com/moshi4/COGclassifier/main/images/customize/piechart/02_piechart_adjust_figsize.png)
 
@@ -43,7 +43,7 @@ Example input file = [classifier_count.tsv](https://raw.githubusercontent.com/mo
 **Show letter on piechart:**
 
     plot_cog_classifier_piechart -i classifier_count.tsv -o 04_piechart_show_letter.html \
-                                 --sort
+                                 --show_letter
 
 ![04_piechart_show_letter.png](https://raw.githubusercontent.com/moshi4/COGclassifier/main/images/customize/piechart/04_piechart_show_letter.png)
 
