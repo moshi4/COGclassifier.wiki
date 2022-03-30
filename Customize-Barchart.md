@@ -60,7 +60,7 @@ Example input file = [classifier_count.tsv](https://raw.githubusercontent.com/mo
 
 **User-customized (Add no classified):**
 
-Use user-customized classifier count file ([classifier_count_change_color.tsv](https://raw.githubusercontent.com/moshi4/COGclassifier/main/example/output/customize/classifier_count_change_color.tsv))
+Use user-customized classifier count file ([classifier_count_add_no_classify.tsv](https://raw.githubusercontent.com/moshi4/COGclassifier/main/example/output/customize/classifier_count_add_no_classify.tsv))
 
     plot_cog_classifier_barchart -i classifier_count_add_no_classify.tsv -o 06_barchart_custom_add_no_classify.html
 
@@ -68,7 +68,7 @@ Use user-customized classifier count file ([classifier_count_change_color.tsv](h
 
 **User-customized (Change color):**
 
-Use user-customized classifier count file ([classifier_count_change_color.tsv](https://raw.githubusercontent.com/moshi4/COGclassifier/main/example/output/customize/classifier_count_add_no_classify.tsv))
+Use user-customized classifier count file ([classifier_count_change_color.tsv](https://raw.githubusercontent.com/moshi4/COGclassifier/main/example/output/customize/classifier_count_change_color.tsv))
 
     plot_cog_classifier_barchart -i classifier_count_change_color.tsv -o 07_barchart_custom_change_color.html
 
