@@ -1,3 +1,3 @@
-- Customize charts
+- Customize Charts
   - [Barchart](https://github.com/moshi4/COGclassifier/wiki/Customize-Barchart)
   - [Piechart](https://github.com/moshi4/COGclassifier/wiki/Customize-Piechart)

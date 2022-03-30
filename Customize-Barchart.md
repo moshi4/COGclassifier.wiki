@@ -1,6 +1,6 @@
 ## Customize Barchart
 
-In this page, explain COGclassifier barchart customized figure.
+This page describes script for customizing COGclassifier barchart figure.
 
 ## Usage
 
@@ -58,7 +58,7 @@ Example input file = [classifier_count.tsv](https://raw.githubusercontent.com/mo
 
 ![05_barchart_descending_sort.png](https://raw.githubusercontent.com/moshi4/COGclassifier/main/images/customize/barchart/05_barchart_descending_sort.png)
 
-**User-customized (Add no classified):**
+**User-customized (Add No COG classified sequences):**
 
 Use user-customized classifier count file ([classifier_count_add_no_classify.tsv](https://raw.githubusercontent.com/moshi4/COGclassifier/main/example/output/customize/classifier_count_add_no_classify.tsv))
 
