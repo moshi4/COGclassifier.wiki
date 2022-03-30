@@ -31,7 +31,7 @@ Example input file = [classifier_count.tsv](https://raw.githubusercontent.com/mo
 **Adjust figure width, height, barwidth:**
 
     plot_cog_classifier_barchart -i classifier_count.tsv -o 02_barchart_adjust_figsize.html \
-                                 --width 280 --width 340 --bar_width 8
+                                 --width 280 --height 340 --bar_width 8
 
 ![02_barchart_adjust_figsize.png](https://raw.githubusercontent.com/moshi4/COGclassifier/main/images/customize/barchart/02_barchart_adjust_figsize.png)
 
